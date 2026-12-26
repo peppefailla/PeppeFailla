@@ -57,7 +57,6 @@
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo" />
   <img width="12" />
-  <img src="https://raw.githubusercontent.com/onlyymax/onlyymax/ed23c468709a3a8d1f9c8847875f10a7b0c965fb/intellij-idea-svgrepo-com.svg" height="40" alt="intellijidea logo" />
   <img width="12" />
   <img src="https://www.svgrepo.com/show/353685/eclipse-icon.svg" height="40" alt="eclipseide logo" />
   <img width="12" />
@@ -80,11 +79,3 @@
 </div>
 
 ###
-
-<h2 align="left">:bar_chart: GitHub Stats</h2>
-
-###
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=PeppeFailla&show_icons=true&theme=dark&hide_border=true&locale=en&layout=compact" alt="onlyymax" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=PeppeFailla&show_icons=true&theme=dark&hide_border=true&locale=en" alt="PeppeFailla" /></p>
