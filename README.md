@@ -25,7 +25,7 @@
 
 ###
 
- 🇮🇹 Italy <br>📚 Computer Science Student <br>💻 Developer Java/Kotlin<br>🐧/🍎/🪟/😈 Any OS</p>
+ 🇮🇹 Italy <br>📚 Computer Science Student <br>🐧/🍎/🪟/😈 Any OS</p>
 
 ###
 
